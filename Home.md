@@ -2,7 +2,7 @@
 
 ## Example Sequences
 
-## Rotate two circles in one direction and then two circles in the opposite direction
+### Rotate two circles in one direction and then two circles in the opposite direction
 ```
 :DPW10:D720:D-720:W1:H
 ```
