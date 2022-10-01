@@ -16,7 +16,19 @@
 ```
 :DPH:A45:A-45:A45:A-45:A0:WM200:H
 ```
+* Go home (using home speed setting)
+* Rotate to absolute -45 degrees.
+* Rotate to absolute 45 degrees.
+* Rotate to absolute -45 degrees.
+* Rotate to absolute 0 degrees.
+* Wait 200 milliseconds.
 * Go home.
+
+## Look forward (faster) and shake head
+```
+:DPA0:A45:A-45:A45:A-45:A0:WM200:H
+```
+* Go home (using target speed setting)
 * Rotate to absolute -45 degrees.
 * Rotate to absolute 45 degrees.
 * Rotate to absolute -45 degrees.
