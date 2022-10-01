@@ -12,7 +12,7 @@
 * Wait 1 second.
 * Go home.
 
-## Look forward and shake head
+### Look forward and shake head
 ```
 :DPH:A45:A-45:A45:A-45:A0:WM200:H
 ```
@@ -24,7 +24,7 @@
 * Wait 200 milliseconds.
 * Go home.
 
-## Look forward (faster) and shake head
+### Look forward (faster) and shake head
 ```
 :DPA0:A45:A-45:A45:A-45:A0:WM200:H
 ```
@@ -36,7 +36,7 @@
 * Wait 200 milliseconds.
 * Go home.
 
-## Shake head at current position
+### Shake head at current position
 ```
 :DPD-45:D90:D-90:D90:D-90:D45
 ```
@@ -47,7 +47,7 @@
 * Rotate relative -90 degrees
 * Rotate relative 45 degrees
 
-## Rotate at different speeds
+### Rotate at different speeds
 ```
 :DPA100,20:W
 :A0,30:W
