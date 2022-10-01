@@ -2,7 +2,7 @@
 
 ## Example Sequences
 
-# Rotate two circles in one direction and then two circles in the opposite direction
+## Rotate two circles in one direction and then two circles in the opposite direction
 ```
 :DPW10:D720:D-720:W1:H
 ```
@@ -12,7 +12,7 @@
 * Wait 1 second.
 * Go home.
 
-# Look forward and shake head
+## Look forward and shake head
 ```
 :DPH:A45:A-45:A45:A-45:A0:WM200:H
 ```
@@ -24,7 +24,7 @@
 * Wait 200 milliseconds.
 * Go home.
 
-# Shake head at current position
+## Shake head at current position
 ```
 :DPD-45:D90:D-90:D90:D-90:D45
 ```
@@ -35,7 +35,7 @@
 * Rotate relative -90 degrees
 * Rotate relative 45 degrees
 
-# Speed test
+## Rotate at different speeds
 ```
 :DPA100,20:W
 :A0,30:W
