@@ -69,3 +69,21 @@
 * Rotate to absolute 0 degrees at 90% of max target speed
 * Rotate to absolute 100 degrees at 100% of max target speed
 
+### Save Sequence: Look forward (faster) and shake head
+```
+#DPS1:A0:A45:A-45:A45:A-45:A0:WM200:H
+```
+* Store sequence #1
+* Go home (using target speed setting)
+* Rotate to absolute -45 degrees.
+* Rotate to absolute 45 degrees.
+* Rotate to absolute -45 degrees.
+* Rotate to absolute 0 degrees.
+* Wait 200 milliseconds.
+* Go home.
+
+### Play Stored Sequence
+```
+:DPS1
+```
+* Play Stored Sequence #1
